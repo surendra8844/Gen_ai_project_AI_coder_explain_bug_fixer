@@ -1,0 +1,77 @@
+# 💻 AI Code Explainer + Bug Fixer (GenAI Project)
+
+## 📌 Project Overview
+
+**AI Code Explainer + Bug Fixer** is a Generative AI–powered application that helps users understand and debug Python code easily.
+
+Users can paste any Python code snippet, and the AI will:
+
+- Explain the code step-by-step
+- Detect syntax and logical errors
+- Suggest improvements
+- Provide corrected code
+
+This project is useful for students, developers, and interview preparation.
+
+---
+
+## 🚀 Features
+
+✅ Paste Python code and get instant explanation
+✅ Automatically finds bugs and errors
+✅ Provides fixed and optimized code
+✅ Clean and interactive UI built with Streamlit
+✅ Powered by OpenAI GPT Models
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|----------|---------|
+| Python | Backend logic |
+| OpenAI API | Code understanding + fixing |
+| Streamlit | Web UI |
+| dotenv | API key management |
+
+---
+
+## 📂 Project Structure
+ai-code-helper/
+│
+├── app.py # Streamlit frontend
+├── utils.py # OpenAI API logic
+├── prompts.py # System prompt template
+├── requirements.txt # Dependencies
+├── .env # API Key file (not uploaded to GitHub)
+└── README.md # Project Documentation
+
+
+
+---
+
+## ⚙ Installation & Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/your-username/ai-code-helper.git
+cd ai-code-helper
+
+Step 2: Create Virtual Environment (Recommended)
+python -m venv venv
+source venv/bin/activate   # For Linux/Mac
+venv\Scripts\activate      # For Windows
+
+
+Step 3: Install Requirements
+pip install -r requirements.txt
+
+Step 4: Add OpenAI API Key
+
+Create a .env file in the project root:
+OPENAI_API_KEY=your_openai_key_here
+
+▶ Run the Application
+streamlit run app.py
+
